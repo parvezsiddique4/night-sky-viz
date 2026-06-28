@@ -1,0 +1,16 @@
+# Star database (33 MB) — download separately
+hyg.csv
+*.csv
+
+# Rendered video outputs
+*.mp4
+*.avi
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.txt
+*.log
