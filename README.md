@@ -1,6 +1,13 @@
 # Night Sky Visualizer 🌌
 
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-2.x-green)
+![Stars](https://img.shields.io/badge/Stars-8%2C921-yellow)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
 > **Step outside. Look up. This shows you exactly what you're seeing — in real time.**
+
+![Night Sky over Richmond VA](preview.png)
 
 A live, accurate star map renderer for **Richmond, VA** that tracks the night sky as Earth rotates beneath it. Every star moves. The Milky Way arches across the dome. Constellations drift westward through the night — just like the real thing.
 
